@@ -1,0 +1,90 @@
+/* --- Global Settings --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+.stApp {
+    font-family: 'Inter', sans-serif;
+    background-color: #121212; /* Deeper dark background */
+    color: #E0E0E0; /* Softer white text */
+}
+
+/* --- Title and Headers --- */
+h1 {
+    font-weight: 700 !important;
+    color: #FFFFFF !important;
+    margin-bottom: 0.5rem !important;
+}
+
+.stMarkdown p {
+    font-size: 1.1rem;
+    color: #B0B0B0; /* Lighter subtitle text */
+}
+
+/* --- Labels (Source/Target Language, etc.) --- */
+.stSelectbox label, .stTextArea label {
+    font-weight: 600;
+    color: #E0E0E0 !important;
+    letter-spacing: 0.05em;
+}
+
+/* --- Input and Output Text Boxes --- */
+/* This targets the actual textarea element inside Streamlit's wrapper */
+.stTextArea>div>div>textarea {
+    background-color: #1E1E1E; /* Slightly lighter than main bg */
+    color: #FFFFFF;
+    border: 1px solid #333333;
+    border-radius: 12px; /* Rounded corners */
+    padding: 15px;
+    font-size: 1rem;
+}
+
+/* Add a subtle focus glow */
+.stTextArea>div>div>textarea:focus {
+    border-color: #6C63FF; /* Purple accent */
+    box-shadow: 0 0 0 2px rgba(108, 99, 255, 0.2);
+}
+
+/* --- The "Translate" Button --- */
+.stButton>button {
+    width: 100%; /* Make it full width */
+    background-color: #6C63FF; /* Modern purple accent */
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease; /* Smooth transition for hover */
+}
+
+/* Button Hover Effect */
+.stButton>button:hover {
+    background-color: #5548c7; /* Slightly darker on hover */
+    box-shadow: 0 4px 12px rgba(108, 99, 255, 0.4);
+    transform: translateY(-2px); /* Subtle lift */
+}
+
+/* Button Active/Click Effect */
+.stButton>button:active {
+    background-color: #4337a3;
+    transform: translateY(0);
+}
+
+/* --- Success Message Box --- */
+/* Target the green alert box */
+.stAlert {
+    background-color: rgba(40, 167, 69, 0.1) !important; /* Subtle green tint */
+    border: 1px solid #28a745 !important; /* Green border */
+    color: #28a745 !important; /* Green text */
+    border-radius: 12px;
+    padding: 1rem;
+    font-weight: 600;
+}
+
+/* --- Translated Text Output Area --- */
+/* You might need to wrap your output text in a st.markdown with a custom class to style it specifically.
+   For now, let's assume it's just a code block or plain text. */
+.stCodeBlock {
+    border-radius: 12px;
+    border: 1px solid #333333;
+    background-color: #1E1E1E !important;
+}
